@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#DC3545"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7FA"
+textColor = "#14141F"
+linkColor = "#C82333"
+borderColor = "#BEC0CD"
+codeBackgroundColor = "#F4F4F8"
+codeTextColor = "#14141F"
+baseRadius = "12px"
+buttonRadius = "10px"
+showWidgetBorder = true
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+baseFontSize = 15
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

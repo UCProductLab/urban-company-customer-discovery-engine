@@ -1,0 +1,4 @@
+# MVP-local dependencies (root requirements.txt is intentionally untouched).
+# Block C's Groq calls use Python's standard library (urllib) — no SDK needed,
+# as proven by groq_smoke_test.py. Streamlit is the only third-party package.
+streamlit>=1.40

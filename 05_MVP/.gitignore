@@ -1,0 +1,5 @@
+# Block A: never commit the LLM API key or local caches.
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc

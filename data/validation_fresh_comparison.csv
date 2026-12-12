@@ -1,0 +1,21 @@
+Research ID,Source,Manual Label,Manual Reason,AI Label,AI Reason,Match
+RA_AS_0143,Apple App Store,Relevant,On-time arrival and good cleaning.,Relevant,Positive feedback about punctuality and quality of work.,True
+RA_AS_0117,Apple App Store,Relevant,Property damage and cashback/wallet complaint.,Relevant,Complaint about damaged tiles and mishandled cashback compensation.,True
+RA_AS_0018,Apple App Store,Insufficient Information,General praise without a specific reason.,Insufficient Information,Short positive comment without specific details about the service or experience.,True
+RA_AS_0078,Apple App Store,Relevant,Specific positive microwave repair experience.,Relevant,The comment describes a completed Urban Company microwave repair service and mentions the professional.,True
+RA_GP_0099,Google Play Store,Relevant,Professional behaviour and service quality feedback.,Relevant,Positive service experience described.,True
+RA_GP_0461,Google Play Store,Relevant,"Booking slot, no-show and wasted-time complaint.",Relevant,Complaint about booking and service delivery issues with Urban Company.,True
+RA_GP_0429,Google Play Store,Relevant,Job refusal after arrival and cancellation charge.,Relevant,Complaint about cleaners refusing service after arrival and cancellation charges deducted.,True
+RA_GP_0250,Google Play Store,Relevant,Inconsistent service quality and training concerns.,Relevant,Direct feedback on employee performance and price changes indicates a UC experience.,True
+RA_REDDIT_0004,Reddit,Relevant,Sofa damage and poor cleaning quality.,Relevant,"Damaged sofa, poor cleaning and ripped fabrics.",True
+RA_REDDIT_0034,Reddit,Relevant,Interest in Urban Company's computer repair service.,Relevant,Question about Urban Company laptop/desktop repair service availability.,True
+RA_REDDIT_0048,Reddit,Relevant,Comparison of Urban Company salon experience with competitors.,Relevant,"The comment details a user’s experience with Urban Company, including booking, service delivery, pros/cons, and future booking intention.",True
+RA_REDDIT_0047,Reddit,Insufficient Information,Company context is not established in this comment.,Relevant,"Describes a first Urban Company appointment where the provider was chatty, indicating a service experience.",False
+RA_TP_0010,Trustpilot,Relevant,Incomplete cleaning and failure to meet promised service.,Relevant,Describes a specific Urban Company service experience with unmet expectations.,True
+RA_TP_0004,Trustpilot,Relevant,Incorrect chemicals damaged bathroom fittings.,Relevant,Negative experience with an unexperienced professional causing damage to bathroom fittings.,True
+RA_TP_0021,Trustpilot,Relevant,Positive washing machine repair experience.,Relevant,Positive service delivery experience with on-time technician and professional repair.,True
+RA_TP_0012,Trustpilot,Relevant,Repeat fault and warranty complaint.,Relevant,Customer reports a negative experience with Urban Company electrician service and warranty dispute.,True
+RA_YT_0440,YouTube,Insufficient Information,Urban Company connection is unclear.,Irrelevant,The comment does not mention Urban Company or any related service.,False
+RA_YT_0238,YouTube,Irrelevant,Unrelated home-tour request.,Relevant,"The comment is a direct request for a home tour, indicating interest in Urban Company’s service.",False
+RA_YT_0109,YouTube,Insufficient Information,Only emojis; no identifiable feedback.,Irrelevant,No mention of Urban Company or related experience.,False
+RA_YT_0076,YouTube,Irrelevant,Political comment unrelated to Urban Company services.,Irrelevant,"The comment references political figures and historical context, with no mention of Urban Company or its services.",True

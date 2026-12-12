@@ -1,0 +1,21 @@
+Research ID,Relevance,Service Category,City,Household Type,How Customer Found UC,Customer Journey Stage,Customer Expectation,Trigger for Service,Rebooked?,Reason,Alternative Used,Unmet Need,Evidence Strength
+RA_AS_0096,Relevant,Insta Help,Not stated,Not stated,Not stated,Service Delivery,Professional to arrive and complete service,Not stated,Yes,"Professional refused to come and cut call, unprofessional behaviour",Not stated,"Professional not arriving, call cut",Strong
+RA_AS_0016,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,"Not friendly, complicated for elderly to review and pay",Not stated,Not stated,Weak
+RA_AS_0031,Relevant,Massage,Not stated,Not stated,Not stated,Service Delivery,Not stated,Not stated,Unclear,"Very relaxing, high quality massage",Not stated,Not stated,Weak
+RA_AS_0159,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Training professionals well and consistent service,Not stated,Not stated,Strong
+RA_GP_0362,Relevant,Not stated,Not stated,Not stated,Instagram Gold help,Service Delivery,Not stated,Not stated,Unclear,"Poor service, extra rates added, professional assigned to other task, limited booking availability",Not stated,Not stated,Strong
+RA_GP_0074,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Positive experience with service,Not stated,Not stated,Weak
+RA_GP_0375,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,"Platform fees added to item costs, increasing final bill",Not stated,Not stated,Weak
+RA_GP_0156,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0105,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0395,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_REDDIT_0044,Relevant,Sofa Cleaning,Not stated,Not stated,Not stated,Service Delivery,Not stated,Not stated,Yes,"Customer claims the service is one of the best, with thorough cleaning and drying process",Not stated,Not stated,Strong
+RA_REDDIT_0041,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Not stated
+RA_TP_0028,Relevant,maids,Not stated,Not stated,Not stated,Booking,Not stated,Not stated,Unclear,"Cancellation of maid due to emergency, no maid available, inconvenience",Not stated,Availability of maid,Strong
+RA_TP_0016,Relevant,House Cleaning,Not stated,Not stated,Not stated,Post-Service,Timely service delivery without cancellation fee,Not stated,Unclear,"Service provider failed to arrive, repeated calls, and a cancellation fee was charged",Not stated,Timely service delivery and no penalty for missed appointment,Strong
+RA_YT_0435,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0441,Relevant,Cleaning,Not stated,Not stated,Not stated,Consideration,Information about cleaning charges,Not stated,Unclear,Seeking cost information,Not stated,Not stated,Weak
+RA_YT_0007,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0185,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0079,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0300,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated

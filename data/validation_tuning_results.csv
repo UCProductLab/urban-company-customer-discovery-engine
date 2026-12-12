@@ -1,0 +1,31 @@
+Research ID,Relevance,Service Category,City,Household Type,How Customer Found UC,Customer Journey Stage,Customer Expectation,Trigger for Service,Rebooked?,Reason,Alternative Used,Unmet Need,Evidence Strength
+RA_GP_0459,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0150,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0246,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,"Use of all machines/equipment, timely arrival, professional courtesy",Not stated,Unclear,"Late arrival, lack of apology, skipping steps, not using required machines/equipment",Not stated,"Use of machines/equipment, timely service, professional courtesy",Medium
+RA_YT_0522,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_TP_0017,Relevant,Therapist,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0021,Relevant,Not stated,Hyderabad,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0201,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0193,Relevant,Water purifier,Not stated,Not stated,Not stated,Not stated,"Improved communication and coordination between customer, technician, and customer care",Product issue,Unclear,Communication needs improvement,Not stated,"Better coordination between customer, technician, and customer care",Strong
+RA_GP_0489,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,No,"Unprofessional behavior, frequent cancellations and rescheduling, poor punctuality",Not stated,Not stated,Strong
+RA_YT_0409,Relevant,Full house cleaning,Not stated,Not stated,YouTube,Not stated,Clarification on whether balcony and bathroom cleaning are included,Not stated,Unclear,Not stated,Not stated,Need for service detail clarification,Weak
+RA_GP_0107,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0385,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Strong
+RA_YT_0129,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_AS_0117,Relevant,Cleaning,Not stated,Not stated,Not stated,Not stated,Cashback to card,Not stated,Unclear,Not stated,Not stated,Cashback not received to card; transferred to wallet and expired,Strong
+RA_GP_0046,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_AS_0141,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0162,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_AS_0140,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0450,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0275,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0311,Irrelevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Weak
+RA_AS_0199,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_TP_0007,Relevant,Maid,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Yes,Not stated,Other platforms,Professional service,Strong
+RA_YT_0401,Relevant,Cleaning,Not stated,Not stated,Not stated,Not stated,Not stated,Diwali cleaning,Unclear,Not stated,Not stated,Not stated,Weak
+RA_YT_0089,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_GP_0092,Insufficient information,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_AS_0200,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Not stated,Not stated,Not stated,Weak
+RA_REDDIT_0014,Relevant,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Fear of rogue service provider and lack of trust in law enforcement,Not stated,Not stated,Medium
+RA_REDDIT_0048,Relevant,Beauty & Grooming,Mumbai,Not stated,Not stated,Not stated,Not stated,Not stated,Unclear,Would consider booking YesMadam again due to good hair styling; Urban Company acceptable if needed; Getlook not available,Not stated,Not stated,Weak
+RA_REDDIT_0050,Relevant,Home Cleaning,Not stated,Not stated,Not stated,Not stated,Trustworthiness and safety of service,Not stated,Unclear,Not stated,Not stated,Safety and trust in service provider,Weak

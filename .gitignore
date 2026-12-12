@@ -1,0 +1,24 @@
+# Urban Company Customer Discovery Engine — deployment safety ignores.
+# Original research folders must NEVER be committed to a public repository.
+# The public app reads derived deployment copies from data/ instead.
+01_Data/
+02_Interviews/
+03_Deck/
+04_Evidence_Log/
+
+# Secrets and local environment
+.env
+.env.*
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tooling / OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.pytest_cache/

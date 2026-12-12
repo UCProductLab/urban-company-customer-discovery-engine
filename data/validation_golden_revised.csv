@@ -1,0 +1,383 @@
+Research ID,AI Output
+RA_AS_0096,"```json
+[
+  {
+    ""Research ID"": ""RA_AS_0096"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Insta Help"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Service Delivery"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Yes"",
+    ""Reason"": ""Bad service and unprofessional behaviour; professional refused to come and cut call"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Strong""
+  }
+]
+```"
+RA_AS_0016,"```json
+[
+  {
+    ""Research ID"": ""RA_AS_0016"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Not stated""
+  }
+]
+```"
+RA_AS_0031,"```json
+[
+  {
+    ""Research ID"": ""RA_AS_0031"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Massage"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Service Delivery"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Very relaxing, satisfied with service"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]
+```"
+RA_AS_0159,"```json
+[
+  {
+    ""Research ID"": ""RA_AS_0159"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Post-Service"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Service quality and professional training"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Strong""
+  }
+]
+```"
+RA_GP_0362,"[
+  {
+    ""Research ID"": ""RA_GP_0362"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""insta gold help"",
+    ""Customer Journey Stage"": ""Service Delivery"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Poor service, extra rates added, professional assigned to other task, booking only available for two days"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Strong""
+  }
+]"
+RA_GP_0074,"[
+  {
+    ""Research ID"": ""RA_GP_0074"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Positive experience with service"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_GP_0375,"```json
+[
+  {
+    ""Research ID"": ""RA_GP_0375"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Post-Service"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Platform fees on items cost increase final bill"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Strong""
+  }
+]
+```"
+RA_GP_0156,"[
+  {
+    ""Research ID"": ""RA_GP_0156"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_GP_0105,"[
+  {
+    ""Research ID"": ""RA_GP_0105"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_GP_0395,"```json
+[
+  {
+    ""Research ID"": ""RA_GP_0395"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""few professionals are not well trained"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]
+```"
+RA_REDDIT_0044,"```json
+[
+  {
+    ""Research ID"": ""RA_REDDIT_0044"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Sofa Cleaning"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Service Delivery"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Yes"",
+    ""Reason"": ""Positive experience; service considered one of the best"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Strong""
+  }
+]
+```"
+RA_TP_0028,"```json
+[
+  {
+    ""Research ID"": ""RA_TP_0028"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Domestic help"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Booking"",
+    ""Customer Expectation"": ""maid availability for scheduled period"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""maid cancellation due to emergency and no maids available"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""maid availability for scheduled period"",
+    ""Evidence Strength"": ""Strong""
+  }
+]
+```"
+RA_TP_0016,"[
+  {
+    ""Research ID"": ""RA_TP_0016"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""House Cleaning"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Service Delivery"",
+    ""Customer Expectation"": ""Timely arrival and completion of cleaning service"",
+    ""Trigger for Service"": ""Need for house cleaning for elderly father"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Service provider did not arrive on time, repeated calls caused disturbance, and a cancellation fee was charged despite no service being rendered"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Reliable service delivery without penalty when the service is not provided"",
+    ""Evidence Strength"": ""Strong""
+  }
+]"
+RA_YT_0435,"[
+  {
+    ""Research ID"": ""RA_YT_0435"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_YT_0441,"[
+  {
+    ""Research ID"": ""RA_YT_0441"",
+    ""Relevance"": ""Relevant"",
+    ""Service Category"": ""Cleaning"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_YT_0007,"```json
+[
+  {
+    ""Research ID"": ""RA_YT_0007"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Not stated"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Not stated""
+  }
+]
+```"
+RA_YT_0185,"[
+  {
+    ""Research ID"": ""RA_YT_0185"",
+    ""Relevance"": ""Insufficient information"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"
+RA_YT_0079,"```json
+[
+  {
+    ""Research ID"": ""RA_YT_0079"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Unclear"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]
+```"
+RA_YT_0300,"```json
+[
+  {
+    ""Research ID"": ""RA_YT_0300"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Not stated"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]
+```"
+RA_REDDIT_0041,"[
+  {
+    ""Research ID"": ""RA_REDDIT_0041"",
+    ""Relevance"": ""Irrelevant"",
+    ""Service Category"": ""Not stated"",
+    ""City"": ""Not stated"",
+    ""Household Type"": ""Not stated"",
+    ""How Customer Found UC"": ""Not stated"",
+    ""Customer Journey Stage"": ""Not stated"",
+    ""Customer Expectation"": ""Not stated"",
+    ""Trigger for Service"": ""Not stated"",
+    ""Rebooked?"": ""Not stated"",
+    ""Reason"": ""Not stated"",
+    ""Alternative Used"": ""Not stated"",
+    ""Unmet Need"": ""Not stated"",
+    ""Evidence Strength"": ""Weak""
+  }
+]"

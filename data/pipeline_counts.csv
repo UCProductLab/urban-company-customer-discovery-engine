@@ -1,0 +1,8 @@
+Stage,Records
+Input records collected,1294
+Cloudflare V3 classified,900
+Cloudflare classification errors,6
+Remaining sent for Groq classification,394
+Groq classified (remaining records),142
+Groq classification errors,33
+Combined classified dataset used in this app,1042

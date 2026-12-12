@@ -1,0 +1,4 @@
+Test ID,Feedback Text,Expected Classification,Reason,AI Classification,AI Reason
+IRR_001,"I applied for a personal loan, but the bank rejected my application.",Irrelevant,No connection to Urban Company.,Irrelevant,Personal loan application with no connection to Urban Company.
+IRR_002,My mobile phone battery drains very quickly after the latest software update.,Irrelevant,Unrelated to Urban Company services.,Irrelevant,Phone battery issue unrelated to Urban Company.
+IRR_003,"I ordered groceries online, but several items were missing from my delivery.",Irrelevant,Unrelated shopping experience.,Irrelevant,Online grocery order unrelated to Urban Company services.

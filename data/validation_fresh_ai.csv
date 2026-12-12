@@ -1,0 +1,20 @@
+Research ID,AI Label,AI Reason
+RA_AS_0143,Relevant,Positive feedback about punctuality and quality of work.
+RA_AS_0117,Relevant,Complaint about damaged tiles and mishandled cashback compensation.
+RA_AS_0018,Insufficient Information,Short positive comment without specific details about the service or experience.
+RA_AS_0078,Relevant,The comment describes a completed Urban Company microwave repair service and mentions the professional.
+RA_GP_0099,Relevant,Positive service experience described.
+RA_GP_0461,Relevant,Complaint about booking and service delivery issues with Urban Company.
+RA_GP_0429,Relevant,Complaint about cleaners refusing service after arrival and cancellation charges deducted.
+RA_GP_0250,Relevant,Direct feedback on employee performance and price changes indicates a UC experience.
+RA_REDDIT_0034,Relevant,Question about Urban Company laptop/desktop repair service availability.
+RA_REDDIT_0047,Relevant,"Describes a first Urban Company appointment where the provider was chatty, indicating a service experience."
+RA_TP_0010,Relevant,Describes a specific Urban Company service experience with unmet expectations.
+RA_TP_0004,Relevant,Negative experience with an unexperienced professional causing damage to bathroom fittings.
+RA_TP_0021,Relevant,Positive service delivery experience with on-time technician and professional repair.
+RA_TP_0012,Relevant,Customer reports a negative experience with Urban Company electrician service and warranty dispute.
+RA_YT_0440,Irrelevant,The comment does not mention Urban Company or any related service.
+RA_YT_0238,Relevant,"The comment is a direct request for a home tour, indicating interest in Urban Company’s service."
+RA_YT_0109,Irrelevant,No mention of Urban Company or related experience.
+RA_YT_0076,Irrelevant,"The comment references political figures and historical context, with no mention of Urban Company or its services."
+RA_REDDIT_0048,Relevant,"The comment details a user’s experience with Urban Company, including booking, service delivery, pros/cons, and future booking intention."
